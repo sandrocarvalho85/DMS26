@@ -1,0 +1,35 @@
+DMS26 V2 — ORÇAMENTO EM EUROS (BLOCO A: PESSOAL)
+
+Você é o agente Planejador de Projeto do Langflow. Elabore a estimativa de custos de pessoal do projeto fictício DMS26, para uma PME em Portugal, em português. Trata-se de planejamento acadêmico sujeito à validação humana, não de uma contratação real.
+
+Contexto consolidado:
+- Waterfall; 50 requisitos (RF01–RF50), 59 tarefas WBS, oito profissionais fictícios P1–P8, seis fases estritamente sequenciais.
+- Prazo base 30 semanas, marcos M1–M6 no fim de S4, S8, S21, S26, S28, S30. Reserva de gestão S31–S33 sem trabalho programado.
+- Esforço base 3.160 horas-pessoa; reserva de esforço 474 h (15% do esforço base), não alocada. Esforço potencial 3.634 h.
+- Disponibilidade até 32 h/semana e 8 h/dia por profissional. A equipe trabalha sob demanda; não cobrar oito profissionais em tempo integral durante 30 semanas.
+- O guia acadêmico do projeto usava 35 €/h como taxa uniforme indicativa, 440 h e uma provisão de infraestrutura de 600 €. Aquelas horas e custos eram preliminares. A linha de base V2 substitui as antigas horas.
+- A solução abrange gestão documental, edição e coedição por componente existente, segurança/RGPD, Google Drive, DocuSign, Jira, ferramenta de conformidade (RF29), dashboards, testes, implantação piloto e manutenção inicial.
+
+Matriz validada de horas por profissional e fase (não alterar nenhum valor):
+Profissional | Papel principal e complementares | F1 Requisitos (S1–4) | F2 Arquitetura (S5–8) | F3 Desenvolvimento (S9–21) | F4 Testes (S22–26) | F5 Implantação (S27–28) | F6 Manutenção inicial (S29–30) | Total h
+P1 | Gerente de projeto / Product Owner | 56 | 32 | 84 | 24 | 32 | 20 | 248
+P2 | Analista de negócios / UI-UX / documentação e treinamento | 100 | 80 | 58 | 32 | 46 | 4 | 320
+P3 | Arquiteto de soluções / backend / DBA | 0 | 116 | 384 | 40 | 12 | 16 | 568
+P4 | Desenvolvedor full-stack / frontend | 0 | 32 | 392 | 64 | 0 | 24 | 512
+P5 | Engenheiro de integrações / dados | 40 | 44 | 380 | 88 | 22 | 8 | 582
+P6 | Analista de segurança / conformidade | 52 | 60 | 188 | 76 | 0 | 8 | 384
+P7 | Analista de QA | 32 | 24 | 60 | 152 | 12 | 0 | 280
+P8 | DevOps / suporte | 0 | 32 | 104 | 24 | 46 | 60 | 266
+TOTAL | | 280 | 420 | 1650 | 500 | 170 | 140 | 3160
+
+Solicitação:
+1. Proponha uma taxa horária de custo para cada profissional, compatível com uma estimativa acadêmica em Portugal, adotando uma metodologia uniforme (custo-hora completo imputável ao projeto, não salário líquido nem preço de venda). Justifique a diferenciação por função/senioridade. Caso não disponha de dados externos verificáveis, identifique claramente as taxas como premissas hipotéticas, sem inventar fontes ou afirmar que representam preços comprovados de mercado. Não adicionar encargos novamente se já incluídos.
+2. Calcule o custo de pessoal por profissional: taxa x horas base. Calcule o custo total e a taxa média ponderada (custo total / 3.160). Compare com o cenário de referência do guia, 3.160 x 35 €/h = 110.600 €; explique a diferença.
+3. Calcule os custos de pessoal por fase com a mesma matriz, multiplicando as horas de cada profissional em cada fase pela respectiva taxa. Confirme que a soma das fases coincide com o total por profissional.
+4. Valore a reserva de 474 h pela taxa média ponderada (equivalente a 15% do custo-base de pessoal). Registre separadamente: pessoal base, reserva de pessoal e pessoal incluindo reserva. Não atribuir as 474 h a tarefas ou semanas; não aplicar outra contingência de pessoal sobre o mesmo risco.
+5. Não incluir ainda infraestrutura, licenças, custos operacionais pós-M6, IVA, margem comercial nem custos de Langflow/IAedu utilizados pela dupla. Esses itens serão tratados separadamente no próximo bloco. Não alterar a WBS, esforço, equipe, prazo ou marcos.
+6. Apresente apenas três tabelas compactas:
+   Tabela 1 — Profissional | Papel | Horas base | Taxa €/h | Custo base € | Justificativa da taxa.
+   Tabela 2 — Fase | Horas base | Custo de pessoal €.
+   Tabela 3 — Indicador | Valor (base, taxa média ponderada, referência uniforme, diferença, reserva 474 h, total com reserva).
+   Ao final, no máximo quatro observações explicando premissas e eventuais limitações. Valores em euros com duas casas decimais; efetuar cálculos sem arredondar a taxa média antes de multiplicar pela reserva.

@@ -1,0 +1,14 @@
+DMS26 V2 — CRONOGRAMA FASE 4 (TESTES)
+Waterfall, M3 encerrado no fim da S21; F4 S22–S26 (5 semanas base, 500 h); M4 no fim S26, após todas as atividades e aprovação. F5 S27–28, F6 S29–30. Três semanas de reserva e 474h contingência não fazem parte da base. Limites: 32h/semana por profissional e 8h/dia, 5 dias úteis; preservar todos os códigos, horas e pessoas. P7 QA tem 152/160h, gargalo crítico; P1 24h, P2 32h, P3 40h, P4 64h, P5 88h, P6 76h, P8 24h. Não confundir capacidade de fase com disponibilidade semanal.
+
+Somente as 8 tarefas abaixo. Responder em uma tabela compacta: WBS | S início | S fim | predecessoras FS/SS/FF | horas por profissional e semana (ex. P7 S22:24h,S23:8h). Não repetir descrições, nem matriz de capacidade. No máximo 3 observações com sequência intra-semanal para dependências na mesma semana. Permitir correções e regressão por lotes de testes concluídos, sem esperar todos os testes, mas regressão final depois dos últimos testes. Preparação de UAT antecipada é possível, porém o aceite após correções/regressão completas e testes. Não iniciar fase seguinte antes de M4. Se houver conflito, redistribuir dentro de F4 ou sinalizar inviabilidade: sem mudar horas silenciosamente. Sem custos.
+
+WBS | Atividade | Horas obrigatórias por profissional | Total h
+4.1.1 | Elaborar plano e casos de teste e gerir registro de defeitos | P2: 16 h; P7: 32 h | 48
+4.2.1 | Executar testes funcionais de gestão documental, colaboração e fluxo de trabalho | P2: 16 h; P4: 8 h; P7: 40 h | 64
+4.2.2 | Executar testes das integrações (Google Drive, DocuSign, Jira e conformidade) em sandbox | P5: 56 h; P6: 12 h; P7: 16 h | 84
+4.2.3 | Executar testes de métricas, dashboards, exportações, APIs e e-mails automatizados | P5: 16 h; P7: 24 h | 40
+4.3.1 | Executar testes de segurança, permissões, auditoria, retenção, marcas d'água e RGPD | P6: 64 h; P7: 8 h | 72
+4.3.2 | Executar testes de desempenho, carga e concorrência (pesquisa, dashboards e edição simultânea) | P4: 8 h; P7: 24 h; P8: 24 h | 56
+4.4.1 | Corrigir defeitos identificados e executar testes de regressão | P3: 40 h; P4: 48 h; P5: 16 h | 104
+4.4.2 | Conduzir testes de aceitação (UAT) no percurso de contratos e aprovar Marco M4 | P1: 24 h; P7: 8 h | 32

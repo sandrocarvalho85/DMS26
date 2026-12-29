@@ -1,0 +1,135 @@
+DMS26 V2 — IDENTIFICAÇÃO E AVALIAÇÃO DE 15 RISCOS
+
+Contexto autossuficiente para o segundo agente (Analista de Riscos). Referência: enunciado DMS26.pdf, pp. 5–6 (50 RF) e p. 9 (entregáveis); guia acadêmico da dupla, pp. 4–5 (categorias, escala e matriz). Sistema hipotético: o trabalho acadêmico consiste em planejar, construir e executar agentes de IA, não desenvolver o DMS real.
+
+Cenário: PME centraliza gestão de contratos: colaborador carrega PDF, adiciona tags, envia para revisão; gestor aprova e solicita assinatura; documento assinado é arquivado e tarefa Jira atualizada; histórico identifica aprovador/versão. Cenário não reduz o escopo dos 50 RF. Quatro perfis: administradores, gestores, colaboradores e partes externas. Integrações: Google Drive, DocuSign, Jira e ferramenta de conformidade RF29 (fornecedor ainda a escolher).
+
+Linha de base V2 validada:
+Fase | Semanas | Esforço base | Marco | Entrega
+F1 Requisitos | S1–S4 | 280 h | M1 S4 | ERS, requisitos e aceitação aprovados
+F2 Projeto e arquitetura | S5–S8 | 420 h | M2 S8 | DAS, arquitetura, protótipos, contratos API e segurança aprovados
+F3 Desenvolvimento | S9–S21 | 1.650 h | M3 S21 | build integrado e documentação
+F4 Testes | S22–S26 | 500 h | M4 S26 | homologação dos 50 RF, regressão, segurança, UAT contratos, sem defeito bloqueador
+F5 Implantação | S27–S28 | 170 h | M5 S28 | piloto, smoke tests, documentação, formação
+F6 Manutenção inicial | S29–S30 | 140 h | M6 S30 | estabilização, restauração, transferência ao suporte
+Total 30 semanas, 59 tarefas, 3.160 h base. Fases sequenciais após aprovação; paralelismo interno e entregas parciais controladas. S31–S33 (3 semanas) de reserva sem alocação programada. Reserva de esforço 474 h (15%), não alocada. Capacidade de 32 h/semana e 8 h/dia por profissional, oito perfis sob demanda; não são 8 FTE. Alocações semanais validadas, mas pouca folga técnica e de calendário em alguns marcos.
+P1 GP/PO (248 h); P2 análise/UX/documentação/formação (320 h); P3 arquitetura/backend/DBA (568 h); P4 full-stack/frontend (512 h); P5 integrações/dados (582 h); P6 segurança/conformidade (384 h); P7 QA (280 h); P8 DevOps/suporte (266 h).
+Gargalos por fase: P3 F2 116/128h e F3 384/416h; P4 F3 392/416h; P5 F3 380/416h; P7 F4 152/160h; P8 F6 60/64h. Horas semanais não ultrapassam 32 h após nivelamento, mas atrasos nos marcos podem requerer replanejamento. Em S26 testes finais e regressão condicionam UAT; S27 prepara configuração não produtiva e treino em homologação; S28 ativação, piloto, smoke tests e aceite; S30 transferência só após estabilização, restauração e fechamento de suporte.
+
+Orçamento acadêmico: pessoal base 139.724,00 €; infraestrutura base 5.730,00 €; total base 145.454,00 €; reservas 20.958,60 € de pessoal (474 h), 885 € eventual extensão de serviços ativos F5–F6, 573 € incerteza de preços/consumo/licenças; total reservas 22.416,60 €; total com reservas 167.870,60 €. Não duplicar contingência nem acioná-la automaticamente. Preços sem cotações confirmadas; ativação por aprovação de gestão.
+Premissas técnicas: escolha da stack, componente de edição/coedição existente embutido, arquitetura de identidade/MFA, sandboxes, contratos OAuth/webhooks e fornecedor RF29 ainda a confirmar. RF16 e RF18 devem coexistir (modo exclusivo com bloqueio forte, modo coedição simultânea real com controle da revisão/publicação; não reduzir coedição a comentários). Hipóteses de dimensionamento: 40 utilizadores, 10 contas de teste, 10.000 documentos, 200 GB, até 5 sessões simultâneas e 100 envelopes DocuSign (20 testes, 80 piloto); subscrições existentes Google Drive/Jira somente se quotas suficientes. Ambientes DEV/TEST (homologação), STAGE e piloto. Incerteza de RGPD, auditoria, retenção em cópias, sincronização/assinatura, segurança de acesso, uso efetivo do piloto, picos de equipe. Não assumir que os riscos já ocorreram.
+
+SOLICITAÇÃO: proponha exatamente 15 riscos distintos em cinco categorias (3 cada), com IDs R01–R15 sequenciais; risco deve ser futuro e incerto (causa/evento/efeito), relacionado ao contexto. Para cada um, indique fase/WBS relevante e RF quando aplicável (não invente códigos; riscos de gestão/recursos podem não ter RF); um responsável P1–P8; probabilidade e impacto B=1/M=2/A=3; nota P×I; mitigação preventiva concreta verificável; gatilho e ação contingencial concisos. Justifique brevemente P/I conforme contexto. Considere controles já previstos; não reapresente trabalho base como custo adicional automático. Inclua cinco tabelas compactas (uma por categoria; mesmas colunas ID | Evento e efeito | Fase/WBS/RF | Resp. | P | I | P×I | Mitigação | Gatilho/contingência) e uma matriz 3×3 com cada ID exatamente uma vez. Linhas = probabilidade A/M/B; colunas impacto B/M/A. Liste notas 9 e 6 em ordem de prioridade e ações imediatas, demais em acompanhamento. Se empate, considere impacto, dependência de marcos e conformidade, justificando. Sem inventar dados quantitativos; estimativas ordinais para revisão humana. Resposta compacta, sem repetição do contexto e sem recalcular orçamento.
+
+CATÁLOGO RF01–RF50 (tradução do enunciado):
+RF01 — Permitir o carregamento de documentos (PDF, DOCX, TXT, etc.).
+RF02 — Criar pastas para organizar documentos.
+RF03 — Editar documentos diretamente no sistema.
+RF04 — Excluir documentos desatualizados ou irrelevantes.
+RF05 — Arquivar versões antigas.
+RF06 — Pesquisar documentos por título, etiquetas ou conteúdo.
+RF07 — Adicionar metadados (etiquetas, palavras-chave, etc.).
+RF08 — Aplicar controle de versões para rastrear alterações.
+RF09 — Restaurar versões anteriores de documentos.
+RF10 — Implementar modelos personalizados de documentos.
+RF11 — Atribuir papéis e permissões aos usuários.
+RF12 — Compartilhar documentos com usuários internos.
+RF13 — Colaborar por meio de comentários e anotações.
+RF14 — Notificar os usuários sobre atualizações de documentos.
+RF15 — Configurar fluxos de aprovação (por exemplo, envio para revisão de um gestor).
+RF16 — Bloquear documentos durante a edição para evitar conflitos.
+RF17 — Definir prazos para tarefas relacionadas a documentos.
+RF18 — Disponibilizar edição em tempo real para trabalho colaborativo.
+RF19 — Marcar documentos como aprovados, rejeitados ou em revisão.
+RF20 — Gerar resumos de tarefas para os usuários.
+RF21 — Criptografar documentos em trânsito e em repouso.
+RF22 — Autenticar usuários com autenticação multifator (MFA).
+RF23 — Definir restrições de acesso baseadas em endereço IP.
+RF24 — Disponibilizar registros de auditoria das atividades dos usuários.
+RF25 — Implementar tratamento de dados em conformidade com o RGPD (GDPR).
+RF26 — Proteger arquivos sensíveis com links de compartilhamento restritos.
+RF27 — Definir políticas de retenção para documentos específicos.
+RF28 — Monitorar tentativas de login malsucedidas.
+RF29 — Integrar ferramentas externas de conformidade (por exemplo, Vanta ou OneTrust).
+RF30 — Permitir a aplicação de marcas d'água em arquivos baixados.
+RF31 — Sincronizar arquivos com provedores de armazenamento em nuvem.
+RF32 — Automatizar backups para serviços externos em nuvem.
+RF33 — Permitir importação e exportação direta de arquivos de plataformas em nuvem.
+RF34 — Solicitar assinaturas eletrônicas para documentos.
+RF35 — Acompanhar o progresso das assinaturas eletrônicas.
+RF36 — Armazenar automaticamente os documentos assinados.
+RF37 — Vincular documentos a tarefas de projeto.
+RF38 — Atualizar o estado das tarefas com base nas revisões de documentos.
+RF39 — Gerar listas de tarefas relacionadas a documentos.
+RF40 — Rastrear visualizações e downloads de documentos.
+RF41 — Gerar relatórios sobre tendências de utilização de documentos.
+RF42 — Monitorar atividades de colaboração.
+RF43 — Exibir os documentos mais acessados.
+RF44 — Disponibilizar relatórios de utilização do armazenamento.
+RF45 — Monitorar a eficiência dos fluxos de trabalho (por exemplo, tempo de aprovação).
+RF46 — Visualizar atividades dos usuários em painéis (dashboards).
+RF47 — Exportar relatórios analíticos nos formatos CSV ou PDF.
+RF48 — Monitorar a atividade das APIs de terceiros.
+RF49 — Gerar relatórios de conformidade para auditorias.
+RF50 — Enviar resumos analíticos automatizados por e-mail.
+
+WBS V2 (59 tarefas): código | atividade | RF | responsáveis/horas | total
+1.1.1 | Elaborar termo de abertura, plano de comunicação e controle de mudanças | — | P1: 24 h | 24 h
+1.1.2 | Alinhar cenário piloto (gestão de contratos) e perfis de usuários com stakeholders | — | P1: 16 h; P2: 4 h | 20 h
+1.2.1 | Levantar requisitos de gestão documental, colaboração e fluxo de trabalho | RF01–RF20 | P2: 40 h; P7: 8 h | 48 h
+1.2.2 | Levantar requisitos de segurança, auditoria, retenção, marcas d'água e RGPD | RF21–RF28, RF30 | P6: 36 h; P7: 8 h | 44 h
+1.2.3 | Especificar requisitos de integrações (Google Drive, DocuSign, Jira e conformidade) e apoiar seleção do fornecedor de RF29 | RF29, RF31–RF39 | P5: 40 h; P6: 16 h | 56 h
+1.2.4 | Levantar requisitos de análise de dados, painéis, exportações e relatórios | RF40–RF50 | P2: 24 h; P7: 8 h | 32 h
+1.3.1 | Consolidar ERS, critérios de aceitação e matriz de rastreabilidade | RF01–RF50 | P2: 32 h; P7: 8 h | 40 h
+1.3.2 | Validar e aprovar formalmente o escopo e a linha de base (Marco M1) | RF01–RF50 | P1: 16 h | 16 h
+2.1.1 | Acompanhar cronograma, dependências e revisões técnicas da fase | — | P1: 20 h | 20 h
+2.2.1 | Definir stack tecnológica, arquitetura em nuvem e desenho dos ambientes | — | P3: 28 h; P8: 24 h | 52 h
+2.2.2 | Modelar banco de dados documental, metadados, versionamento e políticas de retenção | RF01–RF10, RF27 | P3: 28 h; P4: 12 h | 40 h
+2.2.3 | Definir arquitetura de bloqueio e sincronismo para edição em tempo real | RF16, RF18 | P3: 36 h; P4: 20 h; P6: 8 h | 64 h
+2.3.1 | Projetar protótipos de interfaces de gestão documental, colaboração e aprovações | RF01–RF20 | P2: 48 h; P7: 8 h | 56 h
+2.3.2 | Projetar leiautes de painéis analíticos, relatórios e elementos gráficos | RF40–RF50 | P2: 32 h | 32 h
+2.4.1 | Especificar arquitetura de criptografia, MFA, restrição IP, links restritos, auditoria, marcas d'água e RGPD | RF11, RF21–RF28, RF30 | P6: 52 h; P7: 8 h; P8: 8 h | 68 h
+2.4.2 | Especificar contratos de API, OAuth e webhooks (Google Drive, DocuSign, Jira e ferramenta de conformidade) | RF29, RF31–RF39 | P5: 44 h | 44 h
+2.5.1 | Consolidar Documento de Arquitetura de Software (DAS) e aprovar Marco M2 | RF01–RF50 | P1: 12 h; P3: 24 h; P7: 8 h | 44 h
+3.1.1 | Gerenciar frentes paralelas de desenvolvimento e controle de mudanças | — | P1: 72 h | 72 h
+3.1.2 | Configurar repositórios, pipelines CI/CD e ambientes de desenvolvimento/homologação | — | P8: 64 h | 64 h
+3.2.1 | Implementar carregamento, pastas, exclusão e arquivamento de versões antigas | RF01, RF02, RF04, RF05 | P3: 64 h | 64 h
+3.2.2 | Implementar edição direta no sistema e modelos personalizados de documentos | RF03, RF10 | P3: 16 h; P4: 72 h | 88 h
+3.2.3 | Implementar metadados (etiquetas/palavras-chave) e pesquisa por título, etiqueta ou conteúdo | RF06, RF07 | P3: 60 h | 60 h
+3.2.4 | Implementar controle de versões e restauração de versões anteriores | RF08, RF09 | P3: 60 h | 60 h
+3.3.1 | Implementar papéis, permissões e compartilhamento interno de documentos | RF11, RF12 | P3: 56 h; P6: 8 h | 64 h
+3.3.2 | Implementar comentários, anotações e notificações de atualizações | RF13, RF14 | P4: 48 h; P7: 8 h | 56 h
+3.3.3 | Implementar fluxos de aprovação, estados de revisão, prazos e resumos de tarefas | RF15, RF17, RF19, RF20 | P2: 8 h; P4: 72 h | 80 h
+3.3.4 | Implementar bloqueio durante edição e edição colaborativa em tempo real | RF16, RF18 | P3: 32 h; P4: 96 h; P7: 16 h; P8: 16 h | 160 h
+3.4.1 | Implementar criptografia em trânsito/repouso, MFA e restrições por endereço IP | RF21, RF22, RF23 | P6: 64 h; P8: 16 h | 80 h
+3.4.2 | Implementar registros de auditoria e monitoramento de logins malsucedidos | RF24, RF28 | P3: 48 h; P6: 12 h | 60 h
+3.4.3 | Implementar controles RGPD, links restritos, retenção e marcas d'água em downloads | RF25, RF26, RF27, RF30 | P3: 16 h; P4: 8 h; P6: 72 h | 96 h
+3.5.1 | Integrar Google Drive: sincronização, backups automatizados e importação/exportação | RF31, RF32, RF33 | P5: 72 h; P8: 8 h | 80 h
+3.5.2 | Integrar DocuSign: solicitação, acompanhamento e armazenamento de assinados | RF34, RF35, RF36 | P4: 8 h; P5: 64 h | 72 h
+3.5.3 | Integrar Jira: vínculo com tarefas, atualização de estados e listas de tarefas | RF37, RF38, RF39 | P4: 8 h; P5: 56 h | 64 h
+3.5.4 | Integrar ferramenta externa de conformidade (ex.: Vanta ou OneTrust) | RF29 | P5: 64 h; P6: 24 h | 88 h
+3.6.1 | Implementar rastreamento de visualizações/downloads, colaboração, mais acessados e armazenamento | RF40, RF42, RF43, RF44 | P3: 8 h; P5: 56 h | 64 h
+3.6.2 | Implementar relatórios de tendências, eficiência de fluxos e conformidade para auditorias | RF41, RF45, RF49 | P5: 56 h; P6: 8 h | 64 h
+3.6.3 | Implementar dashboards, exportação CSV/PDF, monitoramento de APIs e resumos por e-mail | RF46, RF47, RF48, RF50 | P4: 56 h; P5: 12 h; P7: 8 h | 76 h
+3.7.1 | Produzir documentação técnica de módulos, APIs e configuração das integrações | RF01–RF50 | P2: 50 h | 50 h
+3.7.2 | Executar testes unitários, consolidar build em homologação e aprovar Marco M3 | RF01–RF50 | P1: 12 h; P3: 24 h; P4: 24 h; P7: 28 h | 88 h
+4.1.1 | Elaborar plano e casos de teste e gerir registro de defeitos | RF01–RF50 | P2: 16 h; P7: 32 h | 48 h
+4.2.1 | Executar testes funcionais de gestão documental, colaboração e fluxo de trabalho | RF01–RF20 | P2: 16 h; P4: 8 h; P7: 40 h | 64 h
+4.2.2 | Executar testes das integrações (Google Drive, DocuSign, Jira e conformidade) em sandbox | RF29, RF31–RF39 | P5: 56 h; P6: 12 h; P7: 16 h | 84 h
+4.2.3 | Executar testes de métricas, dashboards, exportações, APIs e e-mails automatizados | RF40–RF50 | P5: 16 h; P7: 24 h | 40 h
+4.3.1 | Executar testes de segurança, permissões, auditoria, retenção, marcas d'água e RGPD | RF11, RF21–RF30 | P6: 64 h; P7: 8 h | 72 h
+4.3.2 | Executar testes de desempenho, carga e concorrência (pesquisa, dashboards e edição simultânea) | RF06, RF16, RF18, RF46 | P4: 8 h; P7: 24 h; P8: 24 h | 56 h
+4.4.1 | Corrigir defeitos identificados e executar testes de regressão | RF01–RF50 | P3: 40 h; P4: 48 h; P5: 16 h | 104 h
+4.4.2 | Conduzir testes de aceitação (UAT) no percurso de contratos e aprovar Marco M4 | RF01–RF50 | P1: 24 h; P7: 8 h | 32 h
+5.1.1 | Planejar janela de implantação, comunicação e procedimento de reversão (rollback) | — | P1: 16 h | 16 h
+5.1.2 | Provisionar infraestrutura de produção, banco de dados, monitoramento e backups | RF21, RF23, RF32, RF48 | P3: 12 h; P8: 30 h | 42 h
+5.1.3 | Configurar credenciais produtivas e webhooks das integrações externas | RF29, RF31–RF39 | P5: 22 h | 22 h
+5.2.1 | Implantar versão piloto em produção e validar disponibilidade (smoke tests) | RF01–RF50 | P7: 12 h; P8: 16 h | 28 h
+5.2.2 | Elaborar manual do usuário, guia rápido e procedimentos de retenção/acesso | RF11, RF25, RF27 | P2: 26 h | 26 h
+5.2.3 | Treinar administradores, gestores e colaboradores nos módulos e integrações | RF01–RF20, RF34–RF39 | P2: 20 h | 20 h
+5.3.1 | Confirmar estabilidade do piloto, integrações ativas e aprovar Marco M5 | — | P1: 16 h | 16 h
+6.1.1 | Monitorar logs de auditoria, logins malsucedidos e saúde das APIs externas | RF24, RF28, RF48 | P5: 8 h; P8: 16 h | 24 h
+6.1.2 | Registrar e tratar incidentes pós-implantação com correções emergenciais | — | P4: 24 h; P8: 28 h | 52 h
+6.1.3 | Testar restauração de backups externos e verificar políticas de retenção | RF09, RF27, RF32 | P3: 16 h; P6: 8 h | 24 h
+6.2.1 | Consolidar registro de incidentes, plano de suporte contínuo e base de conhecimento | — | P2: 4 h; P8: 16 h | 20 h
+6.2.2 | Conduzir transferência formal ao suporte contínuo, lições aprendidas e aprovar Marco M6 | — | P1: 20 h | 20 h

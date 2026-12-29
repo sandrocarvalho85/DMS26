@@ -1,0 +1,16 @@
+# Configuracao local e credenciais
+.env
+.env.*
+*.key
+*.pem
+*.secret
+*.log
+**/credentials.json
+**/01_Planejador_de_Projeto_IAedu.json
+**/02_Analista_de_Riscos_IAedu.json
+**/Historico/
+**/*.inspect.ndjson
+~$*
+Thumbs.db
+.DS_Store
+__pycache__/

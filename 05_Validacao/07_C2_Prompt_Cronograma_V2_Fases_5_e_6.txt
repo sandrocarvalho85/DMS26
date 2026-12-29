@@ -1,0 +1,18 @@
+DMS26 V2 — CRONOGRAMA FASES 5 E 6 (BLOCO C2)
+Waterfall, M4 fim S26. F5 Implantação S27–28, 170h, M5 fim S28; F6 Manutenção Inicial S29–30, 140h, M6 fim S30. Total do bloco 12 tarefas, 310h. Reservas de 3 semanas e 474h excluídas do calendário base. Cinco dias úteis, 8h/dia, máximo 32h/semana por profissional. Preservar todos os códigos, horas e pessoas. P8 F5 46h, F6 60h (gargalo); P2 F5 46h; demais perfis conforme WBS. Não presumir dedicação integral.
+
+Resposta apenas uma tabela compacta: WBS | S início | S fim | predecessoras FS/SS/FF | horas por profissional e semana. Não repetir descrições, nem matriz de capacidade. No máximo 3 observações com sequência intra-semanal para precedências críticas. O plano/rollback deve ser aprovado antes da mudança de infraestrutura de produção, porém preparativos sem alteração produtiva podem antecipar-se com autorização parcial explícita. Smoke tests após piloto disponível. Manual e capacitação podem iniciar com ambiente de homologação, finalizar/confirmar com o piloto. M5 aceite final após implantação, documentação e treino. M6 aceite após estabilização, fechamento operacional, restauração e plano de suporte; preparar transferência antes de fechar, mas só aprovar depois. Se a sequência em 2 semanas não couber nos limites, propor redistribuição dentro da fase ou sinalizar inviabilidade; não apagar horas. Sem custos.
+
+WBS | Atividade | Horas obrigatórias por profissional | Total h
+5.1.1 | Planejar janela de implantação, comunicação e procedimento de reversão (rollback) | P1: 16 h | 16
+5.1.2 | Provisionar infraestrutura de produção, banco de dados, monitoramento e backups | P3: 12 h; P8: 30 h | 42
+5.1.3 | Configurar credenciais produtivas e webhooks das integrações externas | P5: 22 h | 22
+5.2.1 | Implantar versão piloto em produção e validar disponibilidade (smoke tests) | P7: 12 h; P8: 16 h | 28
+5.2.2 | Elaborar manual do usuário, guia rápido e procedimentos de retenção/acesso | P2: 26 h | 26
+5.2.3 | Treinar administradores, gestores e colaboradores nos módulos e integrações | P2: 20 h | 20
+5.3.1 | Confirmar estabilidade do piloto, integrações ativas e aprovar Marco M5 | P1: 16 h | 16
+6.1.1 | Monitorar logs de auditoria, logins malsucedidos e saúde das APIs externas | P5: 8 h; P8: 16 h | 24
+6.1.2 | Registrar e tratar incidentes pós-implantação com correções emergenciais | P4: 24 h; P8: 28 h | 52
+6.1.3 | Testar restauração de backups externos e verificar políticas de retenção | P3: 16 h; P6: 8 h | 24
+6.2.1 | Consolidar registro de incidentes, plano de suporte contínuo e base de conhecimento | P2: 4 h; P8: 16 h | 20
+6.2.2 | Conduzir transferência formal ao suporte contínuo, lições aprendidas e aprovar Marco M6 | P1: 20 h | 20

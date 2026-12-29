@@ -1,0 +1,23 @@
+DMS26 V2 — ORÇAMENTO EM EUROS (BLOCO B: INFRAESTRUTURA, LICENÇAS E SERVIÇOS)
+
+Você é o agente Planejador de Projeto do Langflow. Elabore uma estimativa acadêmica de custos não relacionados a pessoal para o projeto hipotético DMS26 (PME em Portugal), em português. Proposta para validação humana, não cotação comercial.
+
+Linha de base V2 já validada:
+- Waterfall; 50 RF obrigatórios; WBS de 59 tarefas; oito profissionais P1–P8. F1 requisitos S1–4 (280 h); F2 arquitetura S5–8 (420 h); F3 desenvolvimento S9–21 (1.650 h); F4 testes S22–26 (500 h); F5 implantação S27–28 (170 h); F6 manutenção inicial S29–30 (140 h).
+- Total 30 semanas / 3.160 h base. Reserva calendário 3 semanas (S31–33), não programada. Reserva de esforço 474 h.
+- Custo de pessoal base validado: 139.724,00 €; reserva de pessoal 20.958,60 €; pessoal incluindo reserva 160.682,60 €. Não recalcular, não incluir novamente nos subtotais deste bloco.
+- Referência acadêmica preliminar de infraestrutura e serviços: 600 €, para ciclo de 10 semanas e piloto; não é preço comprovado nem limite obrigatório.
+- Cenário: PME centraliza contratos, quatro perfis, gestão documental, versão/restauro, edição/coedição simultânea com componente existente, busca, dashboards, notificações por e-mail, segurança, MFA, criptografia, auditoria, retenção e RGPD; Google Drive (RF31–33), DocuSign (RF34–36), Jira (RF37–39) e ferramenta de conformidade a selecionar para RF29. Planejamento do escopo de 50 RF, não só contratos.
+- Stack, fornecedor de nuvem, componente de coedição e fornecedor RF29 ainda não definitivamente selecionados. Não inventar que foram contratados/selecionados.
+
+Solicitação:
+1. Defina premissas quantitativas coerentes para o piloto de uma PME: número de utilizadores, documentos/armazenamento, coedição simultânea, envelopes de assinatura, ambientes e duração de utilização. Identifique tudo como hipótese de dimensionamento e não como novas exigências. Distinguir uso de desenvolvimento/teste/sandbox e produção piloto.
+2. Estime custos não-pessoal da infraestrutura e serviços necessários até M6: nuvem/compute, banco de dados, armazenamento e backups/versionamento, monitorização/logs, rede/domínio/certificados quando aplicável; editor/coedição e identidade/MFA; utilização de APIs, Google Drive, DocuSign, Jira, conformidade RF29; e-mail/alertas; ferramentas de CI/CD, teste e segurança, caso representem custos incrementais. Não cobrar serviços gratuitos/reutilizados ou incluídos em outro item: registrar custo zero com hipótese explícita; licença/sandbox gratuita não presumir sem condição. Usar provisões quando fornecedor/condição comercial desconhecido. Não reduzir funcionalidade.
+3. Para cada item, listar unidade (mês, licença, utilizador, envelope, pacote etc.), quantidade, período/fases de uso, preço unitário e subtotal em euros, com cálculo explícito. Usar cobrança mensal coerente com as semanas; indicar convenção, por exemplo, 1 mês = 4,345 semanas e arredondamento de cobrança quando aplicável. Não multiplicar indistintamente todos os serviços por 30 semanas. Custos compartilhados devem integrar apenas uma linha; atividades humanas já estão incluídas no pessoal. Se preço real não verificável, indicar premissa/provisão acadêmica; não inventar pesquisas, fontes, preços oficiais ou condições contratuais. Não confundir custo do Langflow/IAedu da dupla com custo do DMS.
+4. Distribuir custos não-pessoal pelas seis fases, conforme período de uso e consumo, reconciliando subtotais com total base. Se cobrança atravessar fases, ratear sem duplicação. Encerrar no M6. Não incluir custos recorrentes pós-M6, IVA, margem comercial ou reserva de pessoal. Nenhuma reserva adicional neste bloco; a contingência será decidida no bloco C. Indicar separadamente, sem somar, eventual exposição incremental se a reserva de 3 semanas for efetivamente utilizada (não assumir duplicação de licenças).
+5. Comparar o total não-pessoal base com os 600 € indicativos anteriores: explicar diferença por prazo, ambientes, licenciamento e consumo. Assinalar itens com elevada incerteza (RF29, coedição, DocuSign, etc.) e decisões necessárias na arquitetura.
+6. Resposta compacta, para evitar timeout:
+   Tabela 1 — Item | Premissa/unidade e quantidade | Período/fases | Preço unitário € | Subtotal base €.
+   Tabela 2 — Fase | Custo não-pessoal € (F1 a F6 e total).
+   Até cinco observações curtas: premissas de volume/cobrança, incertezas, referência de 600 €, exposição incremental da reserva de calendário e exclusões.
+Não refazer a WBS, cronograma, pessoal ou riscos. Todos os valores em euros com duas casas decimais.

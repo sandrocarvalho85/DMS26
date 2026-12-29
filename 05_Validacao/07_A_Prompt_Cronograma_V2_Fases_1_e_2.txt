@@ -1,0 +1,27 @@
+DMS26 — CRONOGRAMA V2 — BLOCO A (FASES 1 E 2)
+Consulta autossuficiente. Planejamento Waterfall V2: 30 semanas base, 3160 h, 59 tarefas, 8 profissionais P1–P8. F1 S1–S4 (280 h), F2 S5–S8 (420 h), F3 S9–S21 (1650 h), F4 S22–S26 (500 h), F5 S27–S28 (170 h), F6 S29–S30 (140 h). Mais 3 semanas de reserva a posicionar depois; não inserir no cronograma base nem alocar as 474 h de contingência. Fases sequenciais, M1 no fim S4 e M2 no fim S8. Máximo 32 h/semana e 8 h/dia por pessoa, 5 dias úteis; não presumir dedicação integral.
+
+Produza APENAS as 17 tarefas das fases 1 e 2. Preserve códigos, nomes, pessoas e horas totais abaixo. Para evitar truncamento, escreva uma única tabela compacta: WBS | início (S) | término (S) | predecessoras + FS/SS/FF | alocação por pessoa e semana (ex.: P2 S1: 16h, S2: 16h). Cada linha deve detalhar todas as horas. Depois, no máximo 5 observações sobre sequência dentro da semana, entregas parciais e aprovação dos marcos. Não repita descrições nem tabela de capacidade (será calculada por validação externa). Comprove as dependências no nível de dia quando predecessor e sucessor caírem na mesma semana; se a soma de horas sequenciais não couber, redistribua as tarefas na própria fase ou sinalize inviabilidade sem apagar horas ou forçar sobreposição. FS = término-início; SS = início-início; FF = término-término. Sobreposições somente com entregas parciais explícitas. Toda aprovação final deve ocorrer após entregáveis completos. Encerrar resposta com M1 S4 e M2 S8 (ou sinalizar conflito). Sem custos.
+
+P1 GP/PO; P2 AN/UI/UX/redação/treino; P3 arquitetura/backend/DBA; P4 full-stack/frontend; P5 integrações/dados; P6 segurança/conformidade; P7 QA; P8 DevOps/suporte. P7 ajuda a definir critérios e testabilidade já nestas fases. Premissa: uso de componente de edição embutido, com modo exclusivo e coedição simultânea; RF29 fornecedor a definir antes do desenho detalhado. Stack, volumes e critérios quantitativos a validar. Preservar todos os RF, quatro integrações Google Drive, DocuSign, Jira e fornecedor RF29.
+
+WBS | Atividade | RF | Alocação obrigatória | Horas
+1.1.1 | Elaborar termo de abertura, plano de comunicação e controle de mudanças | — | P1: 24 h | 24
+1.1.2 | Alinhar cenário piloto (gestão de contratos) e perfis de usuários com stakeholders | — | P1: 16 h; P2: 4 h | 20
+1.2.1 | Levantar requisitos de gestão documental, colaboração e fluxo de trabalho | RF01–RF20 | P2: 40 h; P7: 8 h | 48
+1.2.2 | Levantar requisitos de segurança, auditoria, retenção, marcas d'água e RGPD | RF21–RF28, RF30 | P6: 36 h; P7: 8 h | 44
+1.2.3 | Especificar requisitos de integrações (Google Drive, DocuSign, Jira e conformidade) e apoiar seleção do fornecedor de RF29 | RF29, RF31–RF39 | P5: 40 h; P6: 16 h | 56
+1.2.4 | Levantar requisitos de análise de dados, painéis, exportações e relatórios | RF40–RF50 | P2: 24 h; P7: 8 h | 32
+1.3.1 | Consolidar ERS, critérios de aceitação e matriz de rastreabilidade | RF01–RF50 | P2: 32 h; P7: 8 h | 40
+1.3.2 | Validar e aprovar formalmente o escopo e a linha de base (Marco M1) | RF01–RF50 | P1: 16 h | 16
+2.1.1 | Acompanhar cronograma, dependências e revisões técnicas da fase | — | P1: 20 h | 20
+2.2.1 | Definir stack tecnológica, arquitetura em nuvem e desenho dos ambientes | — | P3: 28 h; P8: 24 h | 52
+2.2.2 | Modelar banco de dados documental, metadados, versionamento e políticas de retenção | RF01–RF10, RF27 | P3: 28 h; P4: 12 h | 40
+2.2.3 | Definir arquitetura de bloqueio e sincronismo para edição em tempo real | RF16, RF18 | P3: 36 h; P4: 20 h; P6: 8 h | 64
+2.3.1 | Projetar protótipos de interfaces de gestão documental, colaboração e aprovações | RF01–RF20 | P2: 48 h; P7: 8 h | 56
+2.3.2 | Projetar leiautes de painéis analíticos, relatórios e elementos gráficos | RF40–RF50 | P2: 32 h | 32
+2.4.1 | Especificar arquitetura de criptografia, MFA, restrição IP, links restritos, auditoria, marcas d'água e RGPD | RF11, RF21–RF28, RF30 | P6: 52 h; P7: 8 h; P8: 8 h | 68
+2.4.2 | Especificar contratos de API, OAuth e webhooks (Google Drive, DocuSign, Jira e ferramenta de conformidade) | RF29, RF31–RF39 | P5: 44 h | 44
+2.5.1 | Consolidar Documento de Arquitetura de Software (DAS) e aprovar Marco M2 | RF01–RF50 | P1: 12 h; P3: 24 h; P7: 8 h | 44
+
+Totais conferidos: F1 P1 56, P2 100, P5 40, P6 52, P7 32 = 280 h; F2 P1 32, P2 80, P3 116, P4 32, P5 44, P6 60, P7 24, P8 32 = 420 h. P3 tem 116h em 4 semanas (128h máximas): atenção à sequência de arquitetura e aprovação M2. A capacidade agregada não garante o cumprimento das dependências.

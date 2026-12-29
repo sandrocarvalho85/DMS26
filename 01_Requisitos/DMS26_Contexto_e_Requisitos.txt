@@ -1,0 +1,296 @@
+DMS26 — CONTEXTO E REQUISITOS DO PROJETO
+Versão 1.0 — Base de entrada dos agentes de IA
+Disciplina: Complementos de Engenharia de Software
+Projeto acadêmico em dupla | Idioma: português
+
+1. OBJETIVO E ESCOPO
+
+O DMS26 (Documentation Management System) é um sistema fictício de gestão documental
+que pretende centralizar o armazenamento, a pesquisa, a colaboração, o controle de
+versões, a aprovação, a segurança e a auditoria de documentos. O sistema deverá
+integrar-se com serviços externos e fornecer relatórios sobre utilização e eficiência.
+
+O objetivo do trabalho acadêmico é planejar o projeto de desenvolvimento do DMS
+com agentes de IA. O desenvolvimento, os testes, a implantação e a manutenção
+do DMS constituem fases hipotéticas do planejamento; não correspondem à
+implementação efetiva do sistema pelos alunos. A implementação prática do
+trabalho acadêmico consiste na construção, execução e validação dos agentes.
+
+Os documentos oficiais de referência são:
+- Enunciado DMS26 do professor, 9 páginas: contexto nas páginas 1–4, requisitos
+  nas páginas 5–6, perfis profissionais nas páginas 7–8 e entregáveis na página 9.
+- DMS26_Guia_Academico.pdf, 6 páginas: proposta preliminar do colega.
+Em caso de divergência, prevalece o enunciado oficial.
+
+2. CENÁRIO ADOTADO PELA DUPLA (GUIA ACADÊMICO, P. 1)
+
+Uma pequena ou média empresa (PME) pretende centralizar a gestão de contratos.
+Um colaborador carrega um PDF, adiciona etiquetas e encaminha a versão para revisão.
+Um gestor aprova o documento e solicita assinatura eletrônica. O documento assinado
+é arquivado e a tarefa associada é atualizada. O histórico permite identificar quem
+aprovou cada versão.
+
+Esse percurso exemplifica a utilização do sistema, mas NÃO reduz o escopo aos
+contratos nem elimina qualquer dos 50 requisitos funcionais.
+
+Perfis de utilização: administradores, gestores, colaboradores e partes externas,
+conforme a necessidade de cada função e as permissões definidas.
+
+Integrações principais escolhidas pela dupla:
+- Google Drive: armazenamento em nuvem, sincronização, backups e importação/exportação.
+- DocuSign: solicitação, acompanhamento e armazenamento de documentos assinados.
+- Jira: associação de documentos a tarefas, atualização de estados e listas de tarefas.
+A integração adicional com ferramenta de conformidade (RF29) também é obrigatória.
+Vanta e OneTrust são exemplos do enunciado; a escolha do fornecedor permanece em aberto.
+
+3. CATÁLOGO DE REQUISITOS FUNCIONAIS OBRIGATÓRIOS (ENUNCIADO, PP. 5–6)
+
+Os identificadores RF01–RF50 correspondem à numeração original do professor,
+com prefixo RF adotado para rastreabilidade. Tradução para português, preservando
+o sentido e os exemplos do original.
+
+3.1. Gestão de documentos (funcionalidades principais)
+
+RF01 — Permitir o carregamento de documentos (PDF, DOCX, TXT, etc.).
+RF02 — Criar pastas para organizar documentos.
+RF03 — Editar documentos diretamente no sistema.
+RF04 — Excluir documentos desatualizados ou irrelevantes.
+RF05 — Arquivar versões antigas.
+RF06 — Pesquisar documentos por título, etiquetas ou conteúdo.
+RF07 — Adicionar metadados (etiquetas, palavras-chave, etc.).
+RF08 — Aplicar controle de versões para rastrear alterações.
+RF09 — Restaurar versões anteriores de documentos.
+RF10 — Implementar modelos personalizados de documentos.
+
+3.2. Colaboração e fluxo de trabalho
+
+RF11 — Atribuir papéis e permissões aos usuários.
+RF12 — Compartilhar documentos com usuários internos.
+RF13 — Colaborar por meio de comentários e anotações.
+RF14 — Notificar os usuários sobre atualizações de documentos.
+RF15 — Configurar fluxos de aprovação (por exemplo, envio para revisão de um gestor).
+RF16 — Bloquear documentos durante a edição para evitar conflitos.
+RF17 — Definir prazos para tarefas relacionadas a documentos.
+RF18 — Disponibilizar edição em tempo real para trabalho colaborativo.
+RF19 — Marcar documentos como aprovados, rejeitados ou em revisão.
+RF20 — Gerar resumos de tarefas para os usuários.
+
+3.3. Segurança e conformidade
+
+RF21 — Criptografar documentos em trânsito e em repouso.
+RF22 — Autenticar usuários com autenticação multifator (MFA).
+RF23 — Definir restrições de acesso baseadas em endereço IP.
+RF24 — Disponibilizar registros de auditoria das atividades dos usuários.
+RF25 — Implementar tratamento de dados em conformidade com o RGPD (GDPR).
+RF26 — Proteger arquivos sensíveis com links de compartilhamento restritos.
+RF27 — Definir políticas de retenção para documentos específicos.
+RF28 — Monitorar tentativas de login malsucedidas.
+RF29 — Integrar ferramentas externas de conformidade (por exemplo, Vanta ou OneTrust).
+RF30 — Permitir a aplicação de marcas d'água em arquivos baixados.
+
+3.4. Integrações com serviços de terceiros
+
+Armazenamento em nuvem — Google Drive:
+RF31 — Sincronizar arquivos com provedores de armazenamento em nuvem.
+RF32 — Automatizar backups para serviços externos em nuvem.
+RF33 — Permitir importação e exportação direta de arquivos de plataformas em nuvem.
+
+Assinatura eletrônica — DocuSign:
+RF34 — Solicitar assinaturas eletrônicas para documentos.
+RF35 — Acompanhar o progresso das assinaturas eletrônicas.
+RF36 — Armazenar automaticamente os documentos assinados.
+
+Gestão de projetos — Jira:
+RF37 — Vincular documentos a tarefas de projeto.
+RF38 — Atualizar o estado das tarefas com base nas revisões de documentos.
+RF39 — Gerar listas de tarefas relacionadas a documentos.
+
+3.5. Análise de dados e relatórios
+
+RF40 — Rastrear visualizações e downloads de documentos.
+RF41 — Gerar relatórios sobre tendências de utilização de documentos.
+RF42 — Monitorar atividades de colaboração.
+RF43 — Exibir os documentos mais acessados.
+RF44 — Disponibilizar relatórios de utilização do armazenamento.
+RF45 — Monitorar a eficiência dos fluxos de trabalho (por exemplo, tempo de aprovação).
+RF46 — Visualizar atividades dos usuários em painéis (dashboards).
+RF47 — Exportar relatórios analíticos nos formatos CSV ou PDF.
+RF48 — Monitorar a atividade das APIs de terceiros.
+RF49 — Gerar relatórios de conformidade para auditorias.
+RF50 — Enviar resumos analíticos automatizados por e-mail.
+
+Controle de cobertura: 10 + 10 + 10 + 9 + 11 = 50 requisitos.
+Nota: a introdução do catálogo original menciona seis categorias, mas a lista
+numerada efetivamente contém cinco grupos principais. Mantêm-se os cinco grupos
+como apresentados e todos os 50 requisitos, sem criar um grupo artificial.
+
+4. ENTREGÁVEIS OBRIGATÓRIOS DO PROFESSOR (ENUNCIADO, P. 9)
+
+4.1. Plano de projeto Waterfall
+- Decomposição do projeto em fases (requisitos, desenho/projeto, desenvolvimento,
+  testes, implantação e manutenção).
+- Entregáveis principais de cada fase.
+- Estimativas de duração e dependências entre fases.
+- Gráfico de Gantt.
+
+4.2. WBS (Work Breakdown Structure / Estrutura Analítica do Projeto)
+- Pelo menos três níveis hierárquicos, dos entregáveis principais até tarefas específicas.
+- Cobertura das funcionalidades principais, integrações, testes e implantação,
+  além das demais atividades necessárias.
+- Responsabilidades atribuídas a papéis da equipe fictícia.
+- Apresentação hierárquica ou tabular.
+- Estimativa do custo potencial total do projeto.
+
+4.3. Avaliação de riscos
+- Pelo menos 15 riscos nas cinco categorias: técnicos, gestão de projetos,
+  recursos, adoção pelos usuários e conformidade.
+- Probabilidade e impacto (baixo, médio e alto) para cada risco.
+- Estratégias de mitigação.
+- Tabela ou matriz de priorização que evidencie os riscos críticos.
+
+4.4. Entrega do software dos agentes de IA
+- Repositório GitHub e/ou código compartilhado com o professor.
+- Utilizar as ferramentas aprendidas nas aulas.
+
+4.5. Apresentação executiva
+- No máximo 15 slides, resumindo os resultados do trabalho.
+- Apresentação em aula, em data a definir.
+
+5. REFERÊNCIA PRELIMINAR DO COLEGA (GUIA ACADÊMICO, PP. 2–3)
+
+Os números desta seção são uma base de comparação, NÃO limites impostos pelo
+professor nem estimativas aprovadas. O agente deve avaliá-los e justificar
+eventuais alterações, preservando a cobertura do escopo.
+
+Cronograma preliminar de 10 semanas relativas ao início do DMS fictício:
+Fase | Semanas | Esforço preliminar | Dependência | Marco e entregável
+1. Requisitos | 1 | 30 h | Início | M1: catálogo, perfis, escopo e critérios de aceitação
+2. Desenho e arquitetura | 2 | 48 h | M1 | M2: interfaces, modelo documental, acessos e desenho das integrações
+3. Desenvolvimento | 3–6 | 256 h | M2 | M3: módulos e conectores integrados, prontos para teste
+4. Testes | 7–8 | 60 h | M3 | M4: relatório de testes e aceitação do percurso do contrato
+5. Implantação | 9 | 24 h | M4 | M5: piloto publicado, guia rápido e procedimento de reversão
+6. Manutenção inicial | 10 | 22 h | M5 | M6: registro de incidentes e plano de suporte
+
+WBS preliminar (tarefas de nível 3, agrupadas nas fases acima):
+Código | Atividade | Papel | Horas
+1.1.1 | Mapear RF01–RF50, perfis e critérios de aceitação | Analista | 30
+2.1.1 | Desenhar interfaces, dados, acesso e contratos de integração | UX e arquitetura | 48
+3.1.1 | Funcionalidades RF01–RF10 | Backend | 64
+3.1.2 | Funcionalidades RF11–RF20 | Frontend | 56
+3.1.3 | Funcionalidades RF21–RF30 | Segurança | 48
+3.2.1 | Google Drive, RF31–RF33 | Integrações | 24
+3.2.2 | DocuSign, RF34–RF36 | Integrações | 18
+3.2.3 | Jira, RF37–RF39 | Integrações | 16
+3.3.1 | Funcionalidades RF40–RF50 | Dados e frontend | 30
+4.1.1 | Testar regras, permissões, integrações e fluxo de contratos | QA e segurança | 60
+5.1.1 | Preparar ambiente, implantar, validar e treinar usuários | Operações | 24
+6.1.1 | Registrar incidentes, testar restauração e transferir ao suporte | Suporte | 22
+
+Orçamento preliminar:
+- Esforço total: 440 horas.
+- Mão de obra: 440 h × 35 EUR/h = 15.400 EUR.
+- Infraestrutura e serviços: 600 EUR.
+- Subtotal: 16.000 EUR.
+- Contingência (10% do subtotal): 1.600 EUR.
+- Total estimado: 17.600 EUR.
+
+Premissas originais: equipe experiente, componentes existentes para edição
+colaborativa e identidade, acesso aos ambientes de teste e implantação piloto.
+O guia não fixa número de profissionais, disponibilidade semanal individual,
+valores detalhados de licenças ou preços de cada perfil profissional.
+A estimativa original é aritmeticamente consistente, mas a viabilidade de
+440 horas e 10 semanas para 50 funcionalidades deve ser avaliada.
+
+6. RECURSOS HUMANOS E TECNOLOGIA (ENUNCIADO, PP. 3, 7–8)
+
+O professor apresenta perfis potenciais, não uma obrigação de contratar 23 pessoas.
+Perfis sugeridos: gerente de projeto, analista de negócios, desenvolvedores
+frontend/backend/full-stack, engenheiro de integração, DevOps, administrador
+de banco de dados, QA, UI/UX, designer gráfico, analista de segurança,
+especialista em conformidade, analista de dados, product owner, suporte,
+especialista em treinamento, consultor de integrações, arquiteto de nuvem e
+redator técnico. Scrum Master é condicionado a metodologia ágil; engenharia de
+machine learning e marketing são opcionais no enunciado.
+
+Uma pessoa poderá acumular papéis quando isso for justificado e sua capacidade
+de trabalho for respeitada. Distinguir a equipe acadêmica de dois alunos da
+equipe profissional fictícia que desenvolveria o DMS.
+
+Opções tecnológicas mencionadas pelo professor, ainda não selecionadas:
+- Frontend: React, Angular ou Vue.js.
+- Backend: Node.js, Django ou Spring Boot.
+- Banco de dados: PostgreSQL ou MongoDB.
+- Hospedagem: AWS, Azure ou Google Cloud.
+- Integrações: REST ou GraphQL.
+O planejamento poderá propor uma combinação adequada, explicitando a premissa.
+Não exigir a implementação simultânea de tecnologias alternativas.
+
+7. ORIENTAÇÕES DE VALIDAÇÃO PARA O PLANEJAMENTO
+
+- Preservar todos os 50 requisitos, inclusive RF29. Relacionar cada RF a pelo menos
+  uma tarefa de implementação na WBS e indicar sua verificação nos testes.
+- Manter as seis fases sequenciais e definir os marcos M1–M6 de aprovação.
+- Detalhar os pacotes da WBS em tarefas de pelo menos três níveis (ex.: 3.2.2).
+- Indicar responsáveis, esforço em horas, dependências e entregáveis.
+- Separar esforço de trabalho (horas-pessoa) de duração de calendário (semanas);
+  indicar a capacidade e disponibilidade dos profissionais para justificar a duração.
+- Revisar as estimativas do guia, inclusive os custos da edição colaborativa,
+  segurança, conformidade, integrações, testes e implantação.
+- Se forem adotadas taxas por perfil, declarar os valores como premissas
+  acadêmicas, não como cotações comerciais verificadas.
+- Evitar dupla contagem de horas de tarefas e pacotes agregados. Reconciliar a soma
+  das tarefas, o esforço por fase, os custos de mão de obra e o orçamento final.
+- Calcular infraestrutura, licenças, serviços e contingência separadamente.
+- Justificar alterações nas estimativas iniciais, sem forçar o preço de 17.600 EUR.
+- Não impor funcionalidades novas como se fossem exigências do professor.
+
+8. REFERÊNCIA PRELIMINAR DE RISCOS (GUIA ACADÊMICO, P. 4)
+
+As notas abaixo são hipóteses iniciais. O agente de riscos deve avaliá-las à
+luz do planejamento revisado e propor ajustes quando fundamentados.
+Escala: B = 1 (baixo), M = 2 (médio), A = 3 (alto).
+Pontuação = probabilidade × impacto. Prioridade imediata: 9; depois 6;
+demais notas em acompanhamento.
+
+ID | Categoria | Evento | P/I | Nota | Mitigação sugerida
+R01 | Técnico | Conflito na edição simultânea | M/A | 6 | Testar concorrência e recuperação de versões.
+R02 | Técnico | Atraso no acesso a serviço externo | A/A | 9 | Confirmar acesso cedo e prever testes simulados.
+R03 | Técnico | Estado da assinatura não atualizado | M/A | 6 | Testar reconciliação entre DMS e fornecedor.
+R04 | Gestão | Alterações ampliam o escopo | A/A | 9 | Aprovar requisitos e avaliar impacto de mudanças.
+R05 | Gestão | Atraso na aprovação de uma fase | M/A | 6 | Definir responsável e data para revisão.
+R06 | Gestão | Esforço de integrações subestimado | M/M | 4 | Rever estimativas após validar contratos dos serviços.
+R07 | Recursos | Conhecimento dos conectores concentrado em uma pessoa | M/M | 4 | Documentar configuração e realizar revisão cruzada.
+R08 | Recursos | Responsável pelos testes indisponível | M/A | 6 | Definir substituto e manter casos de teste documentados.
+R09 | Recursos | Ambiente de teste indisponível | M/M | 4 | Reservar ambiente e janela alternativa.
+R10 | Adoção | Usuários continuam usando anexos por e-mail | M/A | 6 | Realizar piloto com contratos fictícios e treinamento.
+R11 | Adoção | Etiquetas inconsistentes prejudicam pesquisa | M/M | 4 | Definir sugestões de etiquetas e exemplos.
+R12 | Adoção | Fluxo de aprovação confunde gestores | B/M | 2 | Testar com usuários representativos.
+R13 | Conformidade | Documento visível a pessoa não autorizada | A/A | 9 | Validar permissões por papel, documento e link.
+R14 | Conformidade | Exclusão não replicada em todas as cópias | M/A | 6 | Documentar cópias e testar retenção.
+R15 | Conformidade | Dados pessoais aparecem em logs | B/A | 3 | Mascarar dados e revisar registros de teste.
+
+9. ESTRATÉGIA DE EXECUÇÃO ACADÊMICA (PROPOSTA DA DUPLA)
+
+Dois fluxos independentes no Langflow: Chat Input → Agent → Chat Output.
+- Agente 01 — Planejador de Projeto: utiliza esta base para produzir Waterfall,
+  WBS, cronograma, recursos e estimativa de custos.
+- Agente 02 — Analista de Riscos: utiliza esta mesma base e o planejamento
+  revisado pela dupla para gerar e validar o registro e a matriz de riscos.
+- A dupla registra as entradas, as saídas originais e as revisões humanas.
+- Os fluxos são exportados em JSON sem chaves de API. README inclui configuração,
+  instruções de importação e execução e exemplos sem credenciais.
+- Cada integrante testa o fluxo do outro. O modelo e a configuração efetivamente
+  empregados serão documentados após a validação.
+- A proposta utiliza 15 riscos, três por categoria, matriz 3 × 3 e sete slides
+  como roteiro inicial. Essas escolhas não substituem os mínimos/máximos oficiais.
+- O guia do colega informa entrega em 14/01/2027 às 18h30 (Lisboa) e ensaio até
+  13/01/2027. A data de entrega precisa ser confirmada com o professor; a data
+  não consta no enunciado oficial. Não confundir o prazo acadêmico com o
+  cronograma hipotético de desenvolvimento do DMS.
+
+10. STATUS DA BASE
+
+Este arquivo consolida o escopo, as exigências e as propostas preliminares.
+Não é o plano final, nem constitui evidência de execução dos agentes.
+As estimativas, a escolha de tecnologias ainda em aberto e os riscos serão
+validados pela dupla antes da entrega.

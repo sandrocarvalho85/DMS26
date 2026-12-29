@@ -1,0 +1,32 @@
+DMS26 V2 — FASE 3, PARTE 2/2 (9 tarefas, 646 h).
+Fase 3: S9–S21 (13 semanas, 1.650h). M2 fim S8; M3 fim S21. O bloco B1 com 1.004h já foi planejado. Os limites abaixo indicam horas AINDA DISPONÍVEIS na semana para B2, após descontar B1. Não altere horas/pessoas de B2, nem use reserva de contingência. Não ultrapasse a disponibilidade de cada célula; máximo 32h/pessoa/semana e 8h/dia. Cinco dias úteis. Responda com uma tabela de 9 tarefas: WBS | S início | S fim | predecessoras FS/SS/FF | horas por profissional e semana. Use formato P5 S9:24h,S10:32h. Não repita descrições, nem matriz de capacidade. Sinalize conflitos se houver. Máximo 3 observações.
+
+B1: 3.1.1 S9–21; 3.1.2 S9–10 ambiente mínimo S9 após 4h, CI/CD completo S10; 3.2.1 S10–11 upload; 3.2.2 S9–12 edição; 3.2.3 S12–14 pesquisa; 3.2.4 S14–16 versões; 3.3.1 S15–17 permissões; 3.3.2 S12–14 comentários; 3.3.3 S14–17 workflows; 3.3.4 S13–19 coedição; 3.4.1 S11–12 segurança; 3.4.2 S17–20 auditoria; 3.4.3 S18–21 RGPD (P3 termina primeiras 8h S21). Sandboxes/contratos disponíveis após M2. P5 precisa iniciar configuração de conectores S9 e usar entregas parciais. P4 pode preparar adaptadores DocuSign/Jira contra contratos da fase 2 antes de finalizar backend dos conectores; fechar após integração. Métricas podem iniciar com eventos parciais, relatórios com esquemas e dados preliminares, dashboards com contratos e fechamento após relatórios. Documentação e testes unitários de módulos prontos podem antecipar trabalho final; build integrado após todos os módulos concluídos. M3 aprovação final por P1 após build, revisão QA e documentação completas. Na S21 P3 tem 24h disponíveis após as primeiras 8h de 3.4.3; P4 tem 32h disponíveis. P1 pode preparar aprovação antes e dar aceite final após build. Declare SS/FF e condição de entrega parcial, se necessárias. Sem custos.
+
+Limite disponível B2 (h):
+| Semana | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| S9 | 24 | 32 | 32 | 0 | 32 | 32 | 32 | 0 |
+| S10 | 24 | 32 | 0 | 0 | 32 | 32 | 32 | 0 |
+| S11 | 28 | 32 | 0 | 24 | 32 | 0 | 32 | 16 |
+| S12 | 28 | 32 | 0 | 8 | 32 | 0 | 32 | 32 |
+| S13 | 28 | 32 | 0 | 0 | 32 | 32 | 32 | 32 |
+| S14 | 28 | 32 | 0 | 0 | 32 | 32 | 24 | 32 |
+| S15 | 26 | 32 | 0 | 0 | 32 | 32 | 32 | 32 |
+| S16 | 26 | 32 | 0 | 0 | 32 | 32 | 32 | 32 |
+| S17 | 26 | 24 | 0 | 0 | 32 | 12 | 24 | 32 |
+| S18 | 26 | 32 | 8 | 0 | 32 | 8 | 24 | 16 |
+| S19 | 26 | 32 | 0 | 32 | 32 | 8 | 32 | 32 |
+| S20 | 26 | 32 | 0 | 24 | 32 | 8 | 32 | 32 |
+| S21 | 28 | 32 | 24 | 32 | 32 | 32 | 32 | 32 |
+
+WBS | Atividade | Horas obrigatórias por profissional | Total h
+3.5.1 | Integrar Google Drive: sincronização, backups automatizados e importação/exportação | P5: 72 h; P8: 8 h | 80
+3.5.2 | Integrar DocuSign: solicitação, acompanhamento e armazenamento de assinados | P4: 8 h; P5: 64 h | 72
+3.5.3 | Integrar Jira: vínculo com tarefas, atualização de estados e listas de tarefas | P4: 8 h; P5: 56 h | 64
+3.5.4 | Integrar ferramenta externa de conformidade (ex.: Vanta ou OneTrust) | P5: 64 h; P6: 24 h | 88
+3.6.1 | Implementar rastreamento de visualizações/downloads, colaboração, mais acessados e armazenamento | P3: 8 h; P5: 56 h | 64
+3.6.2 | Implementar relatórios de tendências, eficiência de fluxos e conformidade para auditorias | P5: 56 h; P6: 8 h | 64
+3.6.3 | Implementar dashboards, exportação CSV/PDF, monitoramento de APIs e resumos por e-mail | P4: 56 h; P5: 12 h; P7: 8 h | 76
+3.7.1 | Produzir documentação técnica de módulos, APIs e configuração das integrações | P2: 50 h | 50
+3.7.2 | Executar testes unitários, consolidar build em homologação e aprovar Marco M3 | P1: 12 h; P3: 24 h; P4: 24 h; P7: 28 h | 88

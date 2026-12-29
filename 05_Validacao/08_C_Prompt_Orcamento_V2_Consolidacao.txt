@@ -1,0 +1,31 @@
+DMS26 V2 — ORÇAMENTO EM EUROS (BLOCO C: CONSOLIDAÇÃO E CONTINGÊNCIA)
+
+Você é o agente Planejador de Projeto IAedu. Consolide o orçamento acadêmico DMS26 em português, em euros, sem IVA ou margem comercial. Proposta para validação humana, não cotação de mercado.
+
+Linha de base fechada: 59 tarefas WBS, RF01–RF50, 8 profissionais, 6 fases sequenciais Waterfall; 30 semanas base (M1 S4, M2 S8, M3 S21, M4 S26, M5 S28, M6 S30), 3.160 h base, 474 h de reserva de esforço (15%) não alocada, 3 semanas de reserva calendário (S31–33), não programadas. Esforço potencial 3.634 h.
+
+Dados validados (não alterar horas, taxas ou custos):
+Fase | Horas base | Pessoal base (€) | Não-pessoal base (€)
+F1 Requisitos | 280 | 11744,00 | 0,00
+F2 Arquitetura | 420 | 18856,00 | 474,54
+F3 Desenvolvimento | 1650 | 75120,00 | 2927,42
+F4 Testes | 500 | 20888,00 | 1144,39
+F5 Implantação | 170 | 7072,00 | 621,81
+F6 Manutenção inicial | 140 | 6044,00 | 561,84
+TOTAL | 3160 | 139724,00 | 5730,00
+
+Pessoal: taxa média ponderada 139724/3160 (44,22 €/h apresentada); reserva de pessoal já valorizada = 20.958,60 € (474 h × taxa não arredondada); pessoal com reserva = 160.682,60 €. Não aplicar outra percentagem de contingência ao pessoal nem imputar a reserva a fases.
+
+Infraestrutura: 5.730,00 € base, rateada por item e semanas ativas, incluindo compute, BD, armazenamento/backups, logs, coedição, identidade/MFA, DocuSign (100 envelopes: 20 sandbox/80 piloto), RF29, e-mail, CI/CD e segurança. Google Drive e Jira com custo incremental zero somente sob hipótese de subscrições existentes e quotas suficientes. Fornecedores/condições de licença não confirmados. 40 utilizadores, 10 contas técnicas, 10.000 documentos, 200 GB e 5 sessões simultâneas são premissas de orçamento. Exposição adicional se S31–33 acionadas: 885,00 € por eventual mês de renovação dos serviços ativos em F5–F6, mais 3,00 € por cada envelope DocuSign adicional efetivamente usado. Caso atraso em outras fases, reavaliar serviços ativos. Não somar a extensão ao base.
+
+Referência preliminar do Guia Acadêmico: 440 h × 35 €/h = 15.400 €, infraestrutura = 600 €, contingência 10% sobre 16.000 € = 1.600 €, total 17.600 €. A V2 mantém 50 RF e reforça o escopo técnico/validação, com 3.160 h, 30 semanas e custos diferenciados; a referência não é um limite.
+
+Solicitação:
+1. Calcule por fase o custo base total (pessoal + não-pessoal), e reconcilie os totais.
+2. Apresente separadamente custo base, reserva de pessoal 20.958,60 € e uma proposta explícita, fundamentada, para a reserva não-pessoal. Considere exposição de até 885 € pelo cenário de extensão do calendário e incerteza de preços/consumo/licenças. Se propuser reserva adicional para incerteza de preço, evidencie base de cálculo e risco distinto, sem duplicação da mesma exposição. Uma provisão para extensão não é gasto garantido. Se 885 € for a única reserva de infraestrutura, explicite que não cobre automaticamente aumentos de preço ou envelope extra. Não reaplique os 10% do guia a todo o orçamento; não duplicar reserva de esforço, de preço ou de calendário. Caso proponha um percentual simples apenas sobre custo não-pessoal, compare-o com 885 € e justifique se suficiente ou não.
+3. Calcule o total estimado com reservas, percentual global de reserva (reservas / base) e diferença absoluta e percentual em relação à referência de 17.600 €. Identifique claramente o conceito de orçamento base versus orçamento com reserva; não confundir prazo acadêmico com implantação real.
+4. Apenas 3 tabelas:
+   Tabela 1 — Fase | Horas | Pessoal (€) | Infraestrutura (€) | Total base (€).
+   Tabela 2 — Componente | Base de cálculo | Valor (€) (pessoal base, não-pessoal base, total base, reserva de pessoal, reserva não-pessoal detalhada, total reservas, orçamento total).
+   Tabela 3 — Indicador | Referência anterior | V2 | Diferença, incluindo esforço, prazo base e orçamento total; percentual de reserva global.
+5. Até quatro observações: premissas acadêmicas, racional da contingência, decisão de ativação das reservas mediante aprovação, principais condicionantes (RF29, coedição, licenças) e reavaliação após análise de riscos. Sem custos após M6, IVA, margem, nem custos acadêmicos de Langflow/IAedu. Não calcule riscos ainda; não alterar WBS, horas, equipe, prazo ou dependências. Arredondar a cêntimos, mantendo total consistente.
