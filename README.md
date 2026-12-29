@@ -2,9 +2,11 @@
 
 Trabalho académico da disciplina **Complementos de Engenharia de Software**, Universidade Lusófona, Mestrado em Engenharia Informática e Sistemas de Informação.
 
-**Autores:** Sandro Carvalho e Jonathan Osório.
+**Autores:** Jonathan Osório e Sandro Carvalho.
 
 **Ano letivo:** 2026–2027.
+
+**Repositório GitHub:** [github.com/sandrocarvalho85/DMS26](https://github.com/sandrocarvalho85/DMS26)
 
 ## 1. Objetivo
 
